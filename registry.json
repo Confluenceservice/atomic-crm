@@ -9,11 +9,11 @@
       "title": "Atomic CRM",
       "description": "A fully fledged CRM application built with Shadcn Admin Kit",
       "registryDependencies": [
-        "item",
-        "progress",
-        "tabs",
-        "toggle",
-        "toggle-group",
+        "https://ui.shadcn.com/r/styles/base-vega/item.json",
+        "https://ui.shadcn.com/r/styles/base-vega/progress.json",
+        "https://ui.shadcn.com/r/styles/base-vega/tabs.json",
+        "https://ui.shadcn.com/r/styles/base-vega/toggle.json",
+        "https://ui.shadcn.com/r/styles/base-vega/toggle-group.json",
         "https://marmelab.com/shadcn-admin-kit/r/admin.json"
       ],
       "dependencies": [
@@ -30,7 +30,9 @@
         "dompurify@^3.3.1",
         "marked@^17.0.1",
         "@streamparser/json-whatwg@^0.0.22",
-        "mime@^4.1.0"
+        "mime@^4.1.0",
+        "@base-ui/react@^1.8.0",
+        "date-fns@^4.4.0"
       ],
       "files": [
         {
@@ -162,6 +164,18 @@
           "type": "registry:component"
         },
         {
+          "path": "src/components/atomic-crm/search/searchModel.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/atomic-crm/search/RecentContactsGroup.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/atomic-crm/search/GlobalSearchButton.tsx",
+          "type": "registry:component"
+        },
+        {
           "path": "src/components/atomic-crm/sales/useGetSalesName.ts",
           "type": "registry:component"
         },
@@ -202,6 +216,10 @@
           "type": "registry:component"
         },
         {
+          "path": "src/components/atomic-crm/root/config.ts",
+          "type": "registry:component"
+        },
+        {
           "path": "src/components/atomic-crm/root/ConfigurationContext.tsx",
           "type": "registry:component"
         },
@@ -218,6 +236,10 @@
           "type": "registry:component"
         },
         {
+          "path": "src/components/atomic-crm/providers/supabase/searchDealCategories.ts",
+          "type": "registry:component"
+        },
+        {
           "path": "src/components/atomic-crm/providers/supabase/index.ts",
           "type": "registry:component"
         },
@@ -227,6 +249,10 @@
         },
         {
           "path": "src/components/atomic-crm/providers/supabase/authProvider.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/atomic-crm/providers/fakerest/search.ts",
           "type": "registry:component"
         },
         {
@@ -319,6 +345,10 @@
         },
         {
           "path": "src/components/atomic-crm/providers/commons/i18nProvider.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/atomic-crm/providers/commons/getFaviconUrl.ts",
           "type": "registry:component"
         },
         {
@@ -470,6 +500,10 @@
           "type": "registry:component"
         },
         {
+          "path": "src/components/atomic-crm/misc/FormDrawer.tsx",
+          "type": "registry:component"
+        },
+        {
           "path": "src/components/atomic-crm/misc/EditSheet.tsx",
           "type": "registry:component"
         },
@@ -531,10 +565,6 @@
         },
         {
           "path": "src/components/atomic-crm/layout/PullToRefresh.tsx",
-          "type": "registry:component"
-        },
-        {
-          "path": "src/components/atomic-crm/layout/MobileRefreshButton.tsx",
           "type": "registry:component"
         },
         {
@@ -718,6 +748,10 @@
           "type": "registry:component"
         },
         {
+          "path": "src/components/atomic-crm/contacts/useRecentContacts.ts",
+          "type": "registry:component"
+        },
+        {
           "path": "src/components/atomic-crm/contacts/useContactImport.tsx",
           "type": "registry:component"
         },
@@ -810,6 +844,10 @@
           "type": "registry:component"
         },
         {
+          "path": "src/components/atomic-crm/contacts/AutocompleteContactInput.tsx",
+          "type": "registry:component"
+        },
+        {
           "path": "src/components/atomic-crm/companies/sizes.ts",
           "type": "registry:component"
         },
@@ -851,6 +889,10 @@
         },
         {
           "path": "src/components/atomic-crm/companies/CompanyCreate.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/atomic-crm/companies/CompanyContactsMobile.tsx",
           "type": "registry:component"
         },
         {
